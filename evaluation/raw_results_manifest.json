@@ -1,0 +1,932 @@
+[
+  {
+    "batch": "native",
+    "file": "P2IM.Drone_frozen.json",
+    "sha256_original": "e7dc72ac4751fbdcec474ce02bc8e81e471ee2849e117efe50ac5c666a981b06",
+    "sha256_packaged": "8e837005a77742aeddec792e1159fbfb2a3d4cb8819618be230a2d111bd93c92"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Drone_frozen.txt",
+    "sha256_original": "9ef3b2463d47f1530e4e631432caae145a3091f813990b09cdcb32c855b14d96",
+    "sha256_packaged": "9ef3b2463d47f1530e4e631432caae145a3091f813990b09cdcb32c855b14d96"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Drone_frozen_batch.json",
+    "sha256_original": "b47e5097b849154583072760ef241c6a8d3d0fc0d05e950eacce2152e538b8c5",
+    "sha256_packaged": "deefc0cdd0a10b54d847553c15c81d5e69dd7fdddd9c9928ec857a740a82697b"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Drone_frozen_console.log",
+    "sha256_original": "4d3c955bbdc1e1ad495662188db6158567dd74a40346fd24b816d9c437c55056",
+    "sha256_packaged": "4d3c955bbdc1e1ad495662188db6158567dd74a40346fd24b816d9c437c55056"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Drone_frozen_loops.json",
+    "sha256_original": "0e602a4eb7d592767bb41ba557d6a1aef2449bc21d3bb66a06eed18c4406d66d",
+    "sha256_packaged": "0e602a4eb7d592767bb41ba557d6a1aef2449bc21d3bb66a06eed18c4406d66d"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Drone_frozen_memory.json",
+    "sha256_original": "56eaf6796a7de6e7dac72759ae6099199bb308e560ae0ce0649f84d905042e5d",
+    "sha256_packaged": "56eaf6796a7de6e7dac72759ae6099199bb308e560ae0ce0649f84d905042e5d"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Drone_frozen_runtime.log",
+    "sha256_original": "4d3c955bbdc1e1ad495662188db6158567dd74a40346fd24b816d9c437c55056",
+    "sha256_packaged": "4d3c955bbdc1e1ad495662188db6158567dd74a40346fd24b816d9c437c55056"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Drone_frozen_stack.json",
+    "sha256_original": "5a83d16bec3672a07b64be945b32580fcc07161e1d1e0e3304f3fad0f6bbb327",
+    "sha256_packaged": "5a83d16bec3672a07b64be945b32580fcc07161e1d1e0e3304f3fad0f6bbb327"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Gateway_frozen_batch.json",
+    "sha256_original": "71bcf897c3be880562bac91f40fa1bcdd5d5aa720890a9280bd13e9796317c65",
+    "sha256_packaged": "bad624b6e7352d54f643e77e0e06d0cfd3ce64bff7d8d5f62ff638cc2e46db68"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Gateway_frozen_console.log",
+    "sha256_original": "91bff640b0f58f5380bf27125db9e6ac49a89dc71249de20a8637d3f8d324809",
+    "sha256_packaged": "91bff640b0f58f5380bf27125db9e6ac49a89dc71249de20a8637d3f8d324809"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Gateway_frozen_loops.json",
+    "sha256_original": "dc8051dcb599404e143811c1ff7c25d8db597ae48cd6f1f2cfae8ae97cca4086",
+    "sha256_packaged": "dc8051dcb599404e143811c1ff7c25d8db597ae48cd6f1f2cfae8ae97cca4086"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Gateway_frozen_memory.json",
+    "sha256_original": "6fba9e359bdbf4432195be7a943e4b086189e06e934f5a49896413eda3044828",
+    "sha256_packaged": "6fba9e359bdbf4432195be7a943e4b086189e06e934f5a49896413eda3044828"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Gateway_frozen_runtime.log",
+    "sha256_original": "91bff640b0f58f5380bf27125db9e6ac49a89dc71249de20a8637d3f8d324809",
+    "sha256_packaged": "91bff640b0f58f5380bf27125db9e6ac49a89dc71249de20a8637d3f8d324809"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Gateway_frozen_stack.json",
+    "sha256_original": "0766ea9aff5c8cc0fe51e03d4a218d839cf6cd218090956a9a069fcc9d566913",
+    "sha256_packaged": "0766ea9aff5c8cc0fe51e03d4a218d839cf6cd218090956a9a069fcc9d566913"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Reflow_Oven_frozen.json",
+    "sha256_original": "3365aec992e24cd31c47d5389f019c8200bdc776cbc6021164ac12605dcafce5",
+    "sha256_packaged": "86228778d48484cccab234db621bb4786e0ed8aeb29f8cd261df692a8a55d682"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Reflow_Oven_frozen.txt",
+    "sha256_original": "ac074005a8a522fb68349152d234290623f04658dd35aafdf2d8a1827b654b04",
+    "sha256_packaged": "ac074005a8a522fb68349152d234290623f04658dd35aafdf2d8a1827b654b04"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Reflow_Oven_frozen_batch.json",
+    "sha256_original": "fb19b5c9cfa815b97dcda5638fad1f008530fc7d153a2a4b32aaca8a08e913ec",
+    "sha256_packaged": "3cad8505771c88738f09082cd60a22f1a6f510b2346d2abda370441b5555fae8"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Reflow_Oven_frozen_console.log",
+    "sha256_original": "1ac20e273d65b560a729bcda608e7d23b55fcdae19207b5714b95208ee65c782",
+    "sha256_packaged": "1ac20e273d65b560a729bcda608e7d23b55fcdae19207b5714b95208ee65c782"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Reflow_Oven_frozen_loops.json",
+    "sha256_original": "297bb5c4875b9b148ef32c386c3efdbcc9fbaca19a4921dd613a46865e493e3e",
+    "sha256_packaged": "297bb5c4875b9b148ef32c386c3efdbcc9fbaca19a4921dd613a46865e493e3e"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Reflow_Oven_frozen_memory.json",
+    "sha256_original": "6db1dae43ec0bdeb5926e8fad5917c0d6eb1682547d27f049fe0ba571ef12bb4",
+    "sha256_packaged": "6db1dae43ec0bdeb5926e8fad5917c0d6eb1682547d27f049fe0ba571ef12bb4"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Reflow_Oven_frozen_runtime.log",
+    "sha256_original": "1ac20e273d65b560a729bcda608e7d23b55fcdae19207b5714b95208ee65c782",
+    "sha256_packaged": "1ac20e273d65b560a729bcda608e7d23b55fcdae19207b5714b95208ee65c782"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Reflow_Oven_frozen_stack.json",
+    "sha256_original": "cca1cb8abcface1e5112e07d9794559581b59a3b9d4de94bfa6f9ca4945b1da2",
+    "sha256_packaged": "cca1cb8abcface1e5112e07d9794559581b59a3b9d4de94bfa6f9ca4945b1da2"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Soldering_Iron_frozen.json",
+    "sha256_original": "cc087fe8f3a656662da6e1df67cfdf76adef722a639ac27209016328957a941b",
+    "sha256_packaged": "0bc35b816f082a4ce26b9894cc0ef25fb2b8e7f2866f21a0ac7adfc8d5bb058f"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Soldering_Iron_frozen.txt",
+    "sha256_original": "0ca53e5e6f5a85019fca807aa89373b2d1c47484a66b593118324fc4af30449b",
+    "sha256_packaged": "0ca53e5e6f5a85019fca807aa89373b2d1c47484a66b593118324fc4af30449b"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Soldering_Iron_frozen_batch.json",
+    "sha256_original": "a91b0d60fab35424948c4147dc03d56d287b1527f8a83815906cba11d1dc193e",
+    "sha256_packaged": "ac33a8d0db242e875523f087e7dab48f020c27bd9bd5ccd0faef85044e292059"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Soldering_Iron_frozen_console.log",
+    "sha256_original": "83d1f3d02432e35f0d17b31c438477b67fac97fd3d4e7da6c988d09b502973f0",
+    "sha256_packaged": "83d1f3d02432e35f0d17b31c438477b67fac97fd3d4e7da6c988d09b502973f0"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Soldering_Iron_frozen_loops.json",
+    "sha256_original": "e00128a70efa544f5768d60998aff8785354fde8244a0780b65b24fcd8bd4480",
+    "sha256_packaged": "e00128a70efa544f5768d60998aff8785354fde8244a0780b65b24fcd8bd4480"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Soldering_Iron_frozen_memory.json",
+    "sha256_original": "f6342039df3a061417902452c7f533b2af6c2f6ee91ec9e74731621b2b6d71fc",
+    "sha256_packaged": "f6342039df3a061417902452c7f533b2af6c2f6ee91ec9e74731621b2b6d71fc"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Soldering_Iron_frozen_runtime.log",
+    "sha256_original": "83d1f3d02432e35f0d17b31c438477b67fac97fd3d4e7da6c988d09b502973f0",
+    "sha256_packaged": "83d1f3d02432e35f0d17b31c438477b67fac97fd3d4e7da6c988d09b502973f0"
+  },
+  {
+    "batch": "native",
+    "file": "P2IM.Soldering_Iron_frozen_stack.json",
+    "sha256_original": "0e8c576af3ef6d79ce183eeb68fd417f3f8eaa2d0bb1cfb63ae136d79206bb80",
+    "sha256_packaged": "0e8c576af3ef6d79ce183eeb68fd417f3f8eaa2d0bb1cfb63ae136d79206bb80"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.CNC_frozen_batch.json",
+    "sha256_original": "7ff091aa0812f98170d7fd6216c04a45cde9cd03d56841c7afb44b5686293812",
+    "sha256_packaged": "bb19634f3c76fb2ea1f9676146dc633fe20ab715014d378d9482894d77559484"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.CNC_frozen_console.log",
+    "sha256_original": "63f7e2b101ab0fd3deca0cd48e2bb088d114e885cf6395281c51a45be2def14b",
+    "sha256_packaged": "0c0d6a5022c9f4dbcab4b62a0d562f5da99d4337b3f2a46ec1d63dfd4fec9080"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Console_frozen_batch.json",
+    "sha256_original": "94eb04d901c2c02bc49c9d8f09df6b3327cf31d12d1ad62d354d0e9387f2820e",
+    "sha256_packaged": "1b2254e65ae9e0fd06ed7b239ed561c1b5aadca8758beca3404c29072a62f7c0"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Console_frozen_console.log",
+    "sha256_original": "a9d18b009557f3a21fdb9188c4aa0af24e289623e459d3fbf26c78a69c6e8a4e",
+    "sha256_packaged": "a9d18b009557f3a21fdb9188c4aa0af24e289623e459d3fbf26c78a69c6e8a4e"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Console_frozen_loops.json",
+    "sha256_original": "eaf0625dc99f200370c0e7e2d0bd2dec7d816b888938dc3a0bb1c6a236fe8745",
+    "sha256_packaged": "eaf0625dc99f200370c0e7e2d0bd2dec7d816b888938dc3a0bb1c6a236fe8745"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Console_frozen_memory.json",
+    "sha256_original": "73b38c0867fcb5f2b5a9b844a7ce2442c08f7394b883cfa82afc3cdca5e8dcff",
+    "sha256_packaged": "73b38c0867fcb5f2b5a9b844a7ce2442c08f7394b883cfa82afc3cdca5e8dcff"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Console_frozen_runtime.log",
+    "sha256_original": "a9d18b009557f3a21fdb9188c4aa0af24e289623e459d3fbf26c78a69c6e8a4e",
+    "sha256_packaged": "a9d18b009557f3a21fdb9188c4aa0af24e289623e459d3fbf26c78a69c6e8a4e"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Console_frozen_stack.json",
+    "sha256_original": "5f837394d028b7e1468d500f4163f50e3cf9a88ca93e789c7e8ece321d45e0d2",
+    "sha256_packaged": "5f837394d028b7e1468d500f4163f50e3cf9a88ca93e789c7e8ece321d45e0d2"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Heat_Press_frozen.json",
+    "sha256_original": "0cf668d6c15ff2c6b573ec6806173f0e3c415fb0642d1beb18f275d0ab60f3c6",
+    "sha256_packaged": "1acf8c5f3e3eb73bb35626c922cd83bd7581d9f8ca68cf0bd5540da8d295d491"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Heat_Press_frozen.txt",
+    "sha256_original": "f73000a0c85380004b3cc0dd05d57eea84139e4255da647710fa5b5c60cd4f7e",
+    "sha256_packaged": "f73000a0c85380004b3cc0dd05d57eea84139e4255da647710fa5b5c60cd4f7e"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Heat_Press_frozen_batch.json",
+    "sha256_original": "4bd74b5cb73c0ceef19dcb1f14134224ccc642f4f216b85b4e481082d79ccf92",
+    "sha256_packaged": "400c51d30cf63e1205503c08662d2827b71f1bc2e9ed04876e8b08db3f968efe"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Heat_Press_frozen_console.log",
+    "sha256_original": "f49101c680771b492a4daf6512fc4e7462733fb991f686fed4591f59adf76925",
+    "sha256_packaged": "f49101c680771b492a4daf6512fc4e7462733fb991f686fed4591f59adf76925"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Heat_Press_frozen_loops.json",
+    "sha256_original": "2f1761642af061edbd503d0b438125a3c0c9562278dc2f5cf89d03d105ff0c47",
+    "sha256_packaged": "2f1761642af061edbd503d0b438125a3c0c9562278dc2f5cf89d03d105ff0c47"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Heat_Press_frozen_memory.json",
+    "sha256_original": "1b0842c7ae19b2c708bd47ec2fa017e315d3fbd8b843d7c8f059c94c97b55731",
+    "sha256_packaged": "1b0842c7ae19b2c708bd47ec2fa017e315d3fbd8b843d7c8f059c94c97b55731"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Heat_Press_frozen_runtime.log",
+    "sha256_original": "f49101c680771b492a4daf6512fc4e7462733fb991f686fed4591f59adf76925",
+    "sha256_packaged": "f49101c680771b492a4daf6512fc4e7462733fb991f686fed4591f59adf76925"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Heat_Press_frozen_stack.json",
+    "sha256_original": "4dd54fd65c4d0133a5741bc5d5d26adca1038c3227c85663ddd2df8d35aa1c4e",
+    "sha256_packaged": "4dd54fd65c4d0133a5741bc5d5d26adca1038c3227c85663ddd2df8d35aa1c4e"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.PLC_frozen_batch.json",
+    "sha256_original": "f476f9f881f7cf9b0d45cf5c361bde40a085bfc9ece72ae4c6d000273d8ac855",
+    "sha256_packaged": "24187892fc1cf83b0e80302b8ba373e1abf4ed8d4576a2b32b421f5df0045f8b"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.PLC_frozen_console.log",
+    "sha256_original": "7b680fa8facdf9c774fc82b8564aa50e96e8b71538197fa824f87847ec98913f",
+    "sha256_packaged": "7b680fa8facdf9c774fc82b8564aa50e96e8b71538197fa824f87847ec98913f"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.PLC_frozen_loops.json",
+    "sha256_original": "898b1ad8381009f496fbab15822ff1b932cdde5d398cb81b39584111a77cd062",
+    "sha256_packaged": "898b1ad8381009f496fbab15822ff1b932cdde5d398cb81b39584111a77cd062"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.PLC_frozen_memory.json",
+    "sha256_original": "db2ff55de56e7c00d88095bed3f18c936c82420098d63b6d4f89dea5a8fbcdca",
+    "sha256_packaged": "db2ff55de56e7c00d88095bed3f18c936c82420098d63b6d4f89dea5a8fbcdca"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.PLC_frozen_runtime.log",
+    "sha256_original": "7b680fa8facdf9c774fc82b8564aa50e96e8b71538197fa824f87847ec98913f",
+    "sha256_packaged": "7b680fa8facdf9c774fc82b8564aa50e96e8b71538197fa824f87847ec98913f"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.PLC_frozen_stack.json",
+    "sha256_original": "5bb05cd5e595bbbe2dd715ab74f24b5d17ce152e3f0f3a69730de6bd14ec213e",
+    "sha256_packaged": "5bb05cd5e595bbbe2dd715ab74f24b5d17ce152e3f0f3a69730de6bd14ec213e"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Steering_Control_frozen_batch.json",
+    "sha256_original": "f1d78dffd7632820c77b7c41859bfed8054ac75b92d7e590acf317ff8bb701af",
+    "sha256_packaged": "ec383b1f04b3439a8ca8b76a70bda9381c42cd66b4762306842b34863b8e0436"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Steering_Control_frozen_console.log",
+    "sha256_original": "4e473d99c6d5e51259206b8690781a4175afb191b3b41983855dd76a73cc7fed",
+    "sha256_packaged": "4e473d99c6d5e51259206b8690781a4175afb191b3b41983855dd76a73cc7fed"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Steering_Control_frozen_loops.json",
+    "sha256_original": "b87624d48bbd97c592fa02ec7c9a00d1911676b3c8a160576b967cef6d85e3cf",
+    "sha256_packaged": "b87624d48bbd97c592fa02ec7c9a00d1911676b3c8a160576b967cef6d85e3cf"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Steering_Control_frozen_memory.json",
+    "sha256_original": "7436d7212d96ca80c503bed59e60b2074a40600ad67d8673dc29da82d6201afc",
+    "sha256_packaged": "7436d7212d96ca80c503bed59e60b2074a40600ad67d8673dc29da82d6201afc"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Steering_Control_frozen_runtime.log",
+    "sha256_original": "4e473d99c6d5e51259206b8690781a4175afb191b3b41983855dd76a73cc7fed",
+    "sha256_packaged": "4e473d99c6d5e51259206b8690781a4175afb191b3b41983855dd76a73cc7fed"
+  },
+  {
+    "batch": "portability",
+    "file": "P2IM.Steering_Control_frozen_stack.json",
+    "sha256_original": "b8d826cd689f680ab1a3731ca92acecd83b4df7d3e9bf898254c41b23014c38b",
+    "sha256_packaged": "b8d826cd689f680ab1a3731ca92acecd83b4df7d3e9bf898254c41b23014c38b"
+  },
+  {
+    "batch": "portability",
+    "file": "uEmu.3Dprinter_frozen.json",
+    "sha256_original": "347f028aba8b765446a5685572fdf7bc543e723d6b4392fc830edb5f7dc01826",
+    "sha256_packaged": "0c6fbcc9f5c4a473fe7f81334a89d25f9ef1f9f143ce1e0e0237564af9496f91"
+  },
+  {
+    "batch": "portability",
+    "file": "uEmu.3Dprinter_frozen.txt",
+    "sha256_original": "2d2fb75ca6a532e3d14d943b9d1a64ca95833d7a0e3f2c9ec5537e9c944cff50",
+    "sha256_packaged": "2d2fb75ca6a532e3d14d943b9d1a64ca95833d7a0e3f2c9ec5537e9c944cff50"
+  },
+  {
+    "batch": "portability",
+    "file": "uEmu.3Dprinter_frozen_batch.json",
+    "sha256_original": "f82246ce54333f702245180f8cabfb321319369e4c1ab515e38b38ffb14fe45e",
+    "sha256_packaged": "a12ce1108b6a7a54fc6a9c28bea256e45c4912967e0518531811f02b70bf8e2f"
+  },
+  {
+    "batch": "portability",
+    "file": "uEmu.3Dprinter_frozen_console.log",
+    "sha256_original": "4ee3dda8985b3d93ccd871cbdb0d37420cc32d44292aa9b70fa9f1c4c797f075",
+    "sha256_packaged": "4ee3dda8985b3d93ccd871cbdb0d37420cc32d44292aa9b70fa9f1c4c797f075"
+  },
+  {
+    "batch": "portability",
+    "file": "uEmu.3Dprinter_frozen_loops.json",
+    "sha256_original": "a6430ba026cd95c43e4ce8778d6e48e23ef5580bdbfd86d5bc53f5e2a07da3f2",
+    "sha256_packaged": "a6430ba026cd95c43e4ce8778d6e48e23ef5580bdbfd86d5bc53f5e2a07da3f2"
+  },
+  {
+    "batch": "portability",
+    "file": "uEmu.3Dprinter_frozen_memory.json",
+    "sha256_original": "5979858a30da217554c4020f6f9ecc741226ec2aa55fb4fe1dd366db4cbee943",
+    "sha256_packaged": "5979858a30da217554c4020f6f9ecc741226ec2aa55fb4fe1dd366db4cbee943"
+  },
+  {
+    "batch": "portability",
+    "file": "uEmu.3Dprinter_frozen_runtime.log",
+    "sha256_original": "4ee3dda8985b3d93ccd871cbdb0d37420cc32d44292aa9b70fa9f1c4c797f075",
+    "sha256_packaged": "4ee3dda8985b3d93ccd871cbdb0d37420cc32d44292aa9b70fa9f1c4c797f075"
+  },
+  {
+    "batch": "portability",
+    "file": "uEmu.3Dprinter_frozen_stack.json",
+    "sha256_original": "17c39c7eb04eaf671f6ab37c1b1b51a666ae2e57c07b52379c712025c20a2e15",
+    "sha256_packaged": "17c39c7eb04eaf671f6ab37c1b1b51a666ae2e57c07b52379c712025c20a2e15"
+  },
+  {
+    "batch": "selected",
+    "file": "nxp_lwip_http_frozen.json",
+    "sha256_original": "e2ca5e0966a63f90d3d1c2ae7269b1065e9a8ae093a836d223a0e2a2596d65f8",
+    "sha256_packaged": "b7edf56bfc454094517e6c5f6698bd41ec0be7997f576d92b186eb026d5c28c5"
+  },
+  {
+    "batch": "selected",
+    "file": "nxp_lwip_http_frozen.txt",
+    "sha256_original": "8403897ee2a4268099ce04a98a11d05a9984a85925154243030ecb4eca45d967",
+    "sha256_packaged": "8403897ee2a4268099ce04a98a11d05a9984a85925154243030ecb4eca45d967"
+  },
+  {
+    "batch": "selected",
+    "file": "nxp_lwip_http_frozen_batch.json",
+    "sha256_original": "b832853e6f38da687cadc8c0581819ca3b217cdee2ab315d7f6f50ff1fc9707d",
+    "sha256_packaged": "a42c0ff2dc00929d3193f239857daba9cbc16f41a0193c9e1e5875ddda8f0118"
+  },
+  {
+    "batch": "selected",
+    "file": "nxp_lwip_http_frozen_console.log",
+    "sha256_original": "51f278a228f68dea28730f403a3103ce713aa8f4318ef93d0c67dac6ada250c3",
+    "sha256_packaged": "51f278a228f68dea28730f403a3103ce713aa8f4318ef93d0c67dac6ada250c3"
+  },
+  {
+    "batch": "selected",
+    "file": "nxp_lwip_http_frozen_loops.json",
+    "sha256_original": "ce331b0328b29b7203e2dcd453c321b4b265a95b1ff02cb9f2d8551b62cde229",
+    "sha256_packaged": "ce331b0328b29b7203e2dcd453c321b4b265a95b1ff02cb9f2d8551b62cde229"
+  },
+  {
+    "batch": "selected",
+    "file": "nxp_lwip_http_frozen_memory.json",
+    "sha256_original": "deb7fe0fe49beb18c6337f0f76be2d03848a67be233a8ad2ba776a9e68184156",
+    "sha256_packaged": "deb7fe0fe49beb18c6337f0f76be2d03848a67be233a8ad2ba776a9e68184156"
+  },
+  {
+    "batch": "selected",
+    "file": "nxp_lwip_http_frozen_runtime.log",
+    "sha256_original": "51f278a228f68dea28730f403a3103ce713aa8f4318ef93d0c67dac6ada250c3",
+    "sha256_packaged": "51f278a228f68dea28730f403a3103ce713aa8f4318ef93d0c67dac6ada250c3"
+  },
+  {
+    "batch": "selected",
+    "file": "nxp_lwip_http_frozen_stack.json",
+    "sha256_original": "57e6082925e82acfa5f43824cea13db5151259041a1250e132c5aea50ecc743f",
+    "sha256_packaged": "57e6082925e82acfa5f43824cea13db5151259041a1250e132c5aea50ecc743f"
+  },
+  {
+    "batch": "selected",
+    "file": "st-plc_frozen_batch.json",
+    "sha256_original": "6ab2597b11fa7f345038c29bffa5f26cd459402caab7ed13a275218da71f48f9",
+    "sha256_packaged": "9aaf1c87ec51dfa8bd5f00c21167316f923ed5d8863d77126d877e72c0548f6d"
+  },
+  {
+    "batch": "selected",
+    "file": "st-plc_frozen_console.log",
+    "sha256_original": "f5ce2ea2df1b38bbb06df43aae477930b0d8bbe2c60ab4659125f8f1fed1387a",
+    "sha256_packaged": "f5ce2ea2df1b38bbb06df43aae477930b0d8bbe2c60ab4659125f8f1fed1387a"
+  },
+  {
+    "batch": "selected",
+    "file": "st-plc_frozen_loops.json",
+    "sha256_original": "c8aef2e551ba5b094767c97d0dab10f5b80005d897f9e1831551317179c6cd98",
+    "sha256_packaged": "c8aef2e551ba5b094767c97d0dab10f5b80005d897f9e1831551317179c6cd98"
+  },
+  {
+    "batch": "selected",
+    "file": "st-plc_frozen_memory.json",
+    "sha256_original": "61eb1a168f772411452c3c4b4f72eb04b277db95fe599b4dc727edd3bcaf1db1",
+    "sha256_packaged": "61eb1a168f772411452c3c4b4f72eb04b277db95fe599b4dc727edd3bcaf1db1"
+  },
+  {
+    "batch": "selected",
+    "file": "st-plc_frozen_runtime.log",
+    "sha256_original": "f5ce2ea2df1b38bbb06df43aae477930b0d8bbe2c60ab4659125f8f1fed1387a",
+    "sha256_packaged": "f5ce2ea2df1b38bbb06df43aae477930b0d8bbe2c60ab4659125f8f1fed1387a"
+  },
+  {
+    "batch": "selected",
+    "file": "st-plc_frozen_stack.json",
+    "sha256_original": "5202074b032b682d1983e8fb8f4ed0c8ffa8386bf5df71468a8a7d4570278edc",
+    "sha256_packaged": "5202074b032b682d1983e8fb8f4ed0c8ffa8386bf5df71468a8a7d4570278edc"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_sine_frozen.json",
+    "sha256_original": "2b7fad5bc3d2939563f7546a06cc8f5669058dd3f9d2ea270c74e543fc06e628",
+    "sha256_packaged": "7479d9fa4d25264f06d66a1619603922f441b9d38d8a9ce5e1430bb0146da650"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_sine_frozen.txt",
+    "sha256_original": "6bc370adf5948150859fc78626399a4460c26e7ce3c6534f907895b8d561c6c7",
+    "sha256_packaged": "6bc370adf5948150859fc78626399a4460c26e7ce3c6534f907895b8d561c6c7"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_sine_frozen_batch.json",
+    "sha256_original": "685a500058219277ef69c9242b439eb27a8e792bd9c08536a115882f9346bb1a",
+    "sha256_packaged": "000d34590a9577901829c3898853a66e5175c8efd3d1bd10c214a346fa16ffc9"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_sine_frozen_console.log",
+    "sha256_original": "7c1fad03649d625cb6d0822f955a14efd690f9ade18df1e2ac96a76361d13579",
+    "sha256_packaged": "7c1fad03649d625cb6d0822f955a14efd690f9ade18df1e2ac96a76361d13579"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_sine_frozen_loops.json",
+    "sha256_original": "a3f08a11e5c92b6ccb20f2b4882e0eedab8351b6af1e32981a2177c7ba940765",
+    "sha256_packaged": "a3f08a11e5c92b6ccb20f2b4882e0eedab8351b6af1e32981a2177c7ba940765"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_sine_frozen_memory.json",
+    "sha256_original": "d408f04557eb71486900a96696a37b4e5570718797f663c350efd7ed48715155",
+    "sha256_packaged": "d408f04557eb71486900a96696a37b4e5570718797f663c350efd7ed48715155"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_sine_frozen_runtime.log",
+    "sha256_original": "7c1fad03649d625cb6d0822f955a14efd690f9ade18df1e2ac96a76361d13579",
+    "sha256_packaged": "7c1fad03649d625cb6d0822f955a14efd690f9ade18df1e2ac96a76361d13579"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_sine_frozen_stack.json",
+    "sha256_original": "262397b0c47e4927549d2ece17c653ad2b4102f761fccc16470238d6802cd565",
+    "sha256_packaged": "262397b0c47e4927549d2ece17c653ad2b4102f761fccc16470238d6802cd565"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_tcp_echo_server_frozen_batch.json",
+    "sha256_original": "384bc4671c2acd08e7da32e8a3d11c9b44292a186d082bab1f33af83ddd52e40",
+    "sha256_packaged": "060bd8e0cdee4c1641f5e1704a8c5bf6803962def03fddb8a6d37b9913aa2e03"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_tcp_echo_server_frozen_console.log",
+    "sha256_original": "0c1c231e7c3559f1ab0c56da7704976dcde07fdafd9baf2808266e680fa213d1",
+    "sha256_packaged": "0c1c231e7c3559f1ab0c56da7704976dcde07fdafd9baf2808266e680fa213d1"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_tcp_echo_server_frozen_loops.json",
+    "sha256_original": "4b036f9301f17b4447d49734ca0e0de7c13a27279504f0185d8b3f650edffc81",
+    "sha256_packaged": "4b036f9301f17b4447d49734ca0e0de7c13a27279504f0185d8b3f650edffc81"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_tcp_echo_server_frozen_memory.json",
+    "sha256_original": "9f0a1d66d19dac187e8f3469f24c75475e7d8913bd1ebf198361721aae20cdca",
+    "sha256_packaged": "9f0a1d66d19dac187e8f3469f24c75475e7d8913bd1ebf198361721aae20cdca"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_tcp_echo_server_frozen_runtime.log",
+    "sha256_original": "0c1c231e7c3559f1ab0c56da7704976dcde07fdafd9baf2808266e680fa213d1",
+    "sha256_packaged": "0c1c231e7c3559f1ab0c56da7704976dcde07fdafd9baf2808266e680fa213d1"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_tcp_echo_server_frozen_stack.json",
+    "sha256_original": "d463e7349ec7f76ec184f007b441ef925a63a034acabb46920cbd7ac965f0005",
+    "sha256_packaged": "d463e7349ec7f76ec184f007b441ef925a63a034acabb46920cbd7ac965f0005"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_udp_echo_server_frozen_batch.json",
+    "sha256_original": "970cd4672c41b66260b685c6862b93c85e7b4517f06378ecae4a8c02ba55daec",
+    "sha256_packaged": "2cd30d5d121cad8d46709f0c1b9024f1af1aaf235caa0d08e8c1ab8ef44db13c"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_udp_echo_server_frozen_console.log",
+    "sha256_original": "bb133db5c3da8cb3ae5e5f615c85142d2e8afd499d2632a2288a90e6f61ec15b",
+    "sha256_packaged": "bb133db5c3da8cb3ae5e5f615c85142d2e8afd499d2632a2288a90e6f61ec15b"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_udp_echo_server_frozen_loops.json",
+    "sha256_original": "b1165d173ee85df44833af1151e3a98c4229c0dce9aa75f93870870c5914dffa",
+    "sha256_packaged": "b1165d173ee85df44833af1151e3a98c4229c0dce9aa75f93870870c5914dffa"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_udp_echo_server_frozen_memory.json",
+    "sha256_original": "1f9362a26a8b99869072b62d6b068d0c04b207dae94c67ef1d7ebca43396cfeb",
+    "sha256_packaged": "1f9362a26a8b99869072b62d6b068d0c04b207dae94c67ef1d7ebca43396cfeb"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_udp_echo_server_frozen_runtime.log",
+    "sha256_original": "bb133db5c3da8cb3ae5e5f615c85142d2e8afd499d2632a2288a90e6f61ec15b",
+    "sha256_packaged": "bb133db5c3da8cb3ae5e5f615c85142d2e8afd499d2632a2288a90e6f61ec15b"
+  },
+  {
+    "batch": "selected",
+    "file": "stm32_udp_echo_server_frozen_stack.json",
+    "sha256_original": "a341d6f7ace357da5a6a59bb913ada21a5dd392cb29df20f649f2a2435de4db0",
+    "sha256_packaged": "a341d6f7ace357da5a6a59bb913ada21a5dd392cb29df20f649f2a2435de4db0"
+  },
+  {
+    "batch": "selected",
+    "file": "uEmu.GPSTracker_frozen_batch.json",
+    "sha256_original": "50c20d66af61fee23db84b6765612728bf4fe97b08a1ae685d2e4b63911a85a1",
+    "sha256_packaged": "af45ebb29a45b58f710fc1c1484a3a8714e0d177f9714c57e733f27095672479"
+  },
+  {
+    "batch": "selected",
+    "file": "uEmu.GPSTracker_frozen_console.log",
+    "sha256_original": "9b6950972f21f7476b6df2a6638a27e9be01bdd43dc125b3b87b21d07eb82973",
+    "sha256_packaged": "9b6950972f21f7476b6df2a6638a27e9be01bdd43dc125b3b87b21d07eb82973"
+  },
+  {
+    "batch": "selected",
+    "file": "uEmu.GPSTracker_frozen_loops.json",
+    "sha256_original": "8e93790598b06a02d9bf842f0b1fb3a437fa9509a207fe85ccf4ac2d607e3add",
+    "sha256_packaged": "8e93790598b06a02d9bf842f0b1fb3a437fa9509a207fe85ccf4ac2d607e3add"
+  },
+  {
+    "batch": "selected",
+    "file": "uEmu.GPSTracker_frozen_memory.json",
+    "sha256_original": "52dffb25835bf2be1658d3f89edff080afdfcd70a603960dd07da08a72dbf921",
+    "sha256_packaged": "52dffb25835bf2be1658d3f89edff080afdfcd70a603960dd07da08a72dbf921"
+  },
+  {
+    "batch": "selected",
+    "file": "uEmu.GPSTracker_frozen_runtime.log",
+    "sha256_original": "9b6950972f21f7476b6df2a6638a27e9be01bdd43dc125b3b87b21d07eb82973",
+    "sha256_packaged": "9b6950972f21f7476b6df2a6638a27e9be01bdd43dc125b3b87b21d07eb82973"
+  },
+  {
+    "batch": "selected",
+    "file": "uEmu.GPSTracker_frozen_stack.json",
+    "sha256_original": "ff8c85d7a8533c0bed68073db9afd4fa2ed05c6659800a48d6693d5b2d41abe8",
+    "sha256_packaged": "ff8c85d7a8533c0bed68073db9afd4fa2ed05c6659800a48d6693d5b2d41abe8"
+  },
+  {
+    "batch": "selected",
+    "file": "XML_Parser_frozen_batch.json",
+    "sha256_original": "4fef8e24334b4556d28c42e667a9709b1d1000b687d93bda671c92523fc0117a",
+    "sha256_packaged": "ffbeb1e3df4548dbf396be0e45bd9f57fe14463b052967360bfa79947899fc94"
+  },
+  {
+    "batch": "selected",
+    "file": "XML_Parser_frozen_console.log",
+    "sha256_original": "88af7cc9a2f0c319174c69697bfafec719ff5cb72e4091d583ced3992288ce6c",
+    "sha256_packaged": "88af7cc9a2f0c319174c69697bfafec719ff5cb72e4091d583ced3992288ce6c"
+  },
+  {
+    "batch": "selected",
+    "file": "XML_Parser_frozen_loops.json",
+    "sha256_original": "cedda2ae38a3a8245d8c7b1cc7500b042b04a96430f86ac4d4b9681a9382da7b",
+    "sha256_packaged": "cedda2ae38a3a8245d8c7b1cc7500b042b04a96430f86ac4d4b9681a9382da7b"
+  },
+  {
+    "batch": "selected",
+    "file": "XML_Parser_frozen_memory.json",
+    "sha256_original": "b6444499d4f4fe904bfcdd0851244dbc75c8b6a4aba7a9796fa9a4863536d2cb",
+    "sha256_packaged": "b6444499d4f4fe904bfcdd0851244dbc75c8b6a4aba7a9796fa9a4863536d2cb"
+  },
+  {
+    "batch": "selected",
+    "file": "XML_Parser_frozen_runtime.log",
+    "sha256_original": "88af7cc9a2f0c319174c69697bfafec719ff5cb72e4091d583ced3992288ce6c",
+    "sha256_packaged": "88af7cc9a2f0c319174c69697bfafec719ff5cb72e4091d583ced3992288ce6c"
+  },
+  {
+    "batch": "selected",
+    "file": "XML_Parser_frozen_stack.json",
+    "sha256_original": "53044938fc4b9d1532d3e372f90252b95698f8d8b76ea08bf827ab6111e2686f",
+    "sha256_packaged": "53044938fc4b9d1532d3e372f90252b95698f8d8b76ea08bf827ab6111e2686f"
+  },
+  {
+    "batch": "final",
+    "file": "GPS-Receiver_frozen_batch.json",
+    "sha256_original": "68c86a82b967f55c40f3dc1efc304de090d823819d186cc667c09f7dae326592",
+    "sha256_packaged": "376253f4153ed51ec348415840148dfc4a4aac7c8606549508923d8e44668bce"
+  },
+  {
+    "batch": "final",
+    "file": "GPS-Receiver_frozen_console.log",
+    "sha256_original": "ef6ede1f7258a3a2773170deb3c9152c420f628f21f6c1205e6968518634daf9",
+    "sha256_packaged": "ef6ede1f7258a3a2773170deb3c9152c420f628f21f6c1205e6968518634daf9"
+  },
+  {
+    "batch": "final",
+    "file": "GPS-Receiver_frozen_loops.json",
+    "sha256_original": "761ebf17578657f0562b22cfa36e8563e83f93d222b6d906d5a87e73baf8b35f",
+    "sha256_packaged": "761ebf17578657f0562b22cfa36e8563e83f93d222b6d906d5a87e73baf8b35f"
+  },
+  {
+    "batch": "final",
+    "file": "GPS-Receiver_frozen_memory.json",
+    "sha256_original": "ada9395d3edf3ad8f080d2a94b92307734872a01d756dc9799c45799cdd64b2c",
+    "sha256_packaged": "ada9395d3edf3ad8f080d2a94b92307734872a01d756dc9799c45799cdd64b2c"
+  },
+  {
+    "batch": "final",
+    "file": "GPS-Receiver_frozen_runtime.log",
+    "sha256_original": "ef6ede1f7258a3a2773170deb3c9152c420f628f21f6c1205e6968518634daf9",
+    "sha256_packaged": "ef6ede1f7258a3a2773170deb3c9152c420f628f21f6c1205e6968518634daf9"
+  },
+  {
+    "batch": "final",
+    "file": "GPS-Receiver_frozen_stack.json",
+    "sha256_original": "cfee7b03d8e06d01f9c355de295d7f2c21e6d054711120bdc932a46135129092",
+    "sha256_packaged": "cfee7b03d8e06d01f9c355de295d7f2c21e6d054711120bdc932a46135129092"
+  },
+  {
+    "batch": "final",
+    "file": "MIDI-Synthesizer_frozen.json",
+    "sha256_original": "ae157ab4e77e2ebb000fdeb4a94efdca49c967af839a97799dbe47e087bf7b89",
+    "sha256_packaged": "5f317ab1015b3fad469a93ffa8837f107ff2838d5445f0d360ef93c65c081f30"
+  },
+  {
+    "batch": "final",
+    "file": "MIDI-Synthesizer_frozen.txt",
+    "sha256_original": "ea7d17f98570b4edf7c4d47e3177b81ad27ad13f867f41e347ce1af4596f923d",
+    "sha256_packaged": "ea7d17f98570b4edf7c4d47e3177b81ad27ad13f867f41e347ce1af4596f923d"
+  },
+  {
+    "batch": "final",
+    "file": "MIDI-Synthesizer_frozen_batch.json",
+    "sha256_original": "a728845a1080a4ba5de401745323a6e5cf4b9d2a13a8c8dee288a06e0ab97b56",
+    "sha256_packaged": "97c2f6f71046c0e303bf98cc1039d2d609d95234d98ec38f7edef7256c4b7dc7"
+  },
+  {
+    "batch": "final",
+    "file": "MIDI-Synthesizer_frozen_console.log",
+    "sha256_original": "508d05d16953d2d7e7d8919e9763de1c23b7d6a186ceafd9da38423911f5b7c0",
+    "sha256_packaged": "508d05d16953d2d7e7d8919e9763de1c23b7d6a186ceafd9da38423911f5b7c0"
+  },
+  {
+    "batch": "final",
+    "file": "MIDI-Synthesizer_frozen_loops.json",
+    "sha256_original": "d660663f43f4a069a4211889514412bd01f33bc81148cc00db352c18997f1747",
+    "sha256_packaged": "d660663f43f4a069a4211889514412bd01f33bc81148cc00db352c18997f1747"
+  },
+  {
+    "batch": "final",
+    "file": "MIDI-Synthesizer_frozen_memory.json",
+    "sha256_original": "e94e437bf8d80dfaf871c9df15fa7a3261bda4ee723a515cfcb6a55abf220af4",
+    "sha256_packaged": "e94e437bf8d80dfaf871c9df15fa7a3261bda4ee723a515cfcb6a55abf220af4"
+  },
+  {
+    "batch": "final",
+    "file": "MIDI-Synthesizer_frozen_runtime.log",
+    "sha256_original": "508d05d16953d2d7e7d8919e9763de1c23b7d6a186ceafd9da38423911f5b7c0",
+    "sha256_packaged": "508d05d16953d2d7e7d8919e9763de1c23b7d6a186ceafd9da38423911f5b7c0"
+  },
+  {
+    "batch": "final",
+    "file": "MIDI-Synthesizer_frozen_stack.json",
+    "sha256_original": "8587ad5041e8fd54d3f1d7fe12b23ba9891ccda46b347d692a85fd14e7609af3",
+    "sha256_packaged": "8587ad5041e8fd54d3f1d7fe12b23ba9891ccda46b347d692a85fd14e7609af3"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_rf_door_lock_frozen.json",
+    "sha256_original": "29117fb087515c385a109575cab3a0bfcd73e60ae169bd1df9e2e8e31f92003b",
+    "sha256_packaged": "a4066102666e77ee67807ebce8fd10dbe3636649c83364ddedfab7311f7bda0b"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_rf_door_lock_frozen.txt",
+    "sha256_original": "fe681f75c3fa2496efd72d474970ac3e8fc6cae227009cbee00f3aaf18256527",
+    "sha256_packaged": "fe681f75c3fa2496efd72d474970ac3e8fc6cae227009cbee00f3aaf18256527"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_rf_door_lock_frozen_batch.json",
+    "sha256_original": "aefa66a9a9b66747c7b0c9841a6ebc957fbd5424e3a4fe5395eb3fc9d722bae7",
+    "sha256_packaged": "efaea93fd5e4a65bf8a666d88d73e08dfd04cc870f3ff4253459c8b4a2be61fb"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_rf_door_lock_frozen_console.log",
+    "sha256_original": "8f2a9b1d841f45b04e4b2fae1b69a5321846cf044d6272197f0ebb1817f667c1",
+    "sha256_packaged": "8f2a9b1d841f45b04e4b2fae1b69a5321846cf044d6272197f0ebb1817f667c1"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_rf_door_lock_frozen_loops.json",
+    "sha256_original": "8921cb2e7637b99e7b74b4362f73cdb4ac1e969429eb9e213447f02db97633e4",
+    "sha256_packaged": "8921cb2e7637b99e7b74b4362f73cdb4ac1e969429eb9e213447f02db97633e4"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_rf_door_lock_frozen_memory.json",
+    "sha256_original": "ab9c3eda841c2e1581224be5c31c7a2a3ad0b5b83527cc84ceab48dfc5dfe09f",
+    "sha256_packaged": "ab9c3eda841c2e1581224be5c31c7a2a3ad0b5b83527cc84ceab48dfc5dfe09f"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_rf_door_lock_frozen_runtime.log",
+    "sha256_original": "8f2a9b1d841f45b04e4b2fae1b69a5321846cf044d6272197f0ebb1817f667c1",
+    "sha256_packaged": "8f2a9b1d841f45b04e4b2fae1b69a5321846cf044d6272197f0ebb1817f667c1"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_rf_door_lock_frozen_stack.json",
+    "sha256_original": "401b962f39445098340f6e138f1034aea98ed04eddf4e546101248416daf7807",
+    "sha256_packaged": "401b962f39445098340f6e138f1034aea98ed04eddf4e546101248416daf7807"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_thermostat_frozen.json",
+    "sha256_original": "71171bd462a487c079a4ffe5f162a7fdbd2821ef9c06bba530dc2b83fa63808d",
+    "sha256_packaged": "ff8a1cb68f047ec709c3b1d29e8b8df2ebefdc2b50f3d9a39ddbc38fdf94e016"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_thermostat_frozen.txt",
+    "sha256_original": "178dbe6fa0f9cfab5d199b61107492b7775877d6eb44d6aaa32711ceaa5e1401",
+    "sha256_packaged": "178dbe6fa0f9cfab5d199b61107492b7775877d6eb44d6aaa32711ceaa5e1401"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_thermostat_frozen_batch.json",
+    "sha256_original": "e8978e149607c21bcb3805ee66bf8a38f1b8307e1b9ba7ad01cfafb249bd580f",
+    "sha256_packaged": "9f69fdbd4aafbf4c639fd9ecb13e2f3bd9cf7ae8aa9c0889eaa77f55a6096048"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_thermostat_frozen_console.log",
+    "sha256_original": "640a67cb629829025f98953a42c7b2d06afe6cc42a170c785e1d6030414f6e31",
+    "sha256_packaged": "640a67cb629829025f98953a42c7b2d06afe6cc42a170c785e1d6030414f6e31"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_thermostat_frozen_loops.json",
+    "sha256_original": "fde6c05349189004eb261926aaf0456503c4bdbb6f706754bfbedff04b93c44c",
+    "sha256_packaged": "fde6c05349189004eb261926aaf0456503c4bdbb6f706754bfbedff04b93c44c"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_thermostat_frozen_memory.json",
+    "sha256_original": "c5c35632f661adaf95ba40a91299100a584e4532af7c5c5041053ecddbeb1071",
+    "sha256_packaged": "c5c35632f661adaf95ba40a91299100a584e4532af7c5c5041053ecddbeb1071"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_thermostat_frozen_runtime.log",
+    "sha256_original": "640a67cb629829025f98953a42c7b2d06afe6cc42a170c785e1d6030414f6e31",
+    "sha256_packaged": "640a67cb629829025f98953a42c7b2d06afe6cc42a170c785e1d6030414f6e31"
+  },
+  {
+    "batch": "final",
+    "file": "Pretender.max32_thermostat_frozen_stack.json",
+    "sha256_original": "446fb9d92103c1d8a6ea415c532800446e6203cf1f2cdb71d4dbd4ccdedf60ae",
+    "sha256_packaged": "446fb9d92103c1d8a6ea415c532800446e6203cf1f2cdb71d4dbd4ccdedf60ae"
+  },
+  {
+    "batch": "final",
+    "file": "Stepper-Motor_frozen_batch.json",
+    "sha256_original": "e5404b9514c23e7c76299132852d8562ec2b5a443077e680218f3724f4ca5a7f",
+    "sha256_packaged": "cb43ef1c4888462e3e27e3213a19f79cc278a9440782832a2b1e7684bbe31ec9"
+  },
+  {
+    "batch": "final",
+    "file": "Stepper-Motor_frozen_console.log",
+    "sha256_original": "0197b580ceb1c7d97cd8b7a8e5898876207de771b334bf402bcf26948bdeec8f",
+    "sha256_packaged": "0197b580ceb1c7d97cd8b7a8e5898876207de771b334bf402bcf26948bdeec8f"
+  },
+  {
+    "batch": "final",
+    "file": "Stepper-Motor_frozen_loops.json",
+    "sha256_original": "945ac9090fd58e7450abf6d7f92801d568971d0e9c5822d3ac5e1868d6cd6b56",
+    "sha256_packaged": "945ac9090fd58e7450abf6d7f92801d568971d0e9c5822d3ac5e1868d6cd6b56"
+  },
+  {
+    "batch": "final",
+    "file": "Stepper-Motor_frozen_memory.json",
+    "sha256_original": "e12d48c26b95a449fa5e54e91efaefb539750e2ac2d84af46ab7c3948dfcdf66",
+    "sha256_packaged": "e12d48c26b95a449fa5e54e91efaefb539750e2ac2d84af46ab7c3948dfcdf66"
+  },
+  {
+    "batch": "final",
+    "file": "Stepper-Motor_frozen_runtime.log",
+    "sha256_original": "0197b580ceb1c7d97cd8b7a8e5898876207de771b334bf402bcf26948bdeec8f",
+    "sha256_packaged": "0197b580ceb1c7d97cd8b7a8e5898876207de771b334bf402bcf26948bdeec8f"
+  },
+  {
+    "batch": "final",
+    "file": "Stepper-Motor_frozen_stack.json",
+    "sha256_original": "e3757381ae258b58c26e7abcdd603306621b970c542ae4aa0d20a1995aae8b89",
+    "sha256_packaged": "e3757381ae258b58c26e7abcdd603306621b970c542ae4aa0d20a1995aae8b89"
+  },
+  {
+    "batch": "robot",
+    "file": "Robot_generic.json",
+    "sha256_original": "aaa8fae59cd5fd11b26ee66bfffb2e2e4fa3ce08c696f73704698049005cd9bc",
+    "sha256_packaged": "ab99815edced514649a11e7cfb065bfdd628fbe4e31f50c0290f2973b9d6abfd"
+  },
+  {
+    "batch": "robot",
+    "file": "Robot_generic.txt",
+    "sha256_original": "9186e01ba53dbb8bb7c38eb81f6ab22272b158bbe2019fe6f5357cf4b36d32b5",
+    "sha256_packaged": "9186e01ba53dbb8bb7c38eb81f6ab22272b158bbe2019fe6f5357cf4b36d32b5"
+  },
+  {
+    "batch": "robot",
+    "file": "Robot_generic_console.log",
+    "sha256_original": "a84a67fcc81d6965ff9c6d389045b9ed7a5036dd98d97f36b283960f568e82e0",
+    "sha256_packaged": "a84a67fcc81d6965ff9c6d389045b9ed7a5036dd98d97f36b283960f568e82e0"
+  },
+  {
+    "batch": "robot",
+    "file": "Robot_generic_loops.json",
+    "sha256_original": "2e3234c9196bca39d973e766012bc0e46f15214a2d16b18c54adcda7693650db",
+    "sha256_packaged": "2e3234c9196bca39d973e766012bc0e46f15214a2d16b18c54adcda7693650db"
+  },
+  {
+    "batch": "robot",
+    "file": "Robot_generic_memory.json",
+    "sha256_original": "885059bb3542bf7301dcb3d51201b70962b9cdb67bbbefa19bb3b5686ae5f8d9",
+    "sha256_packaged": "885059bb3542bf7301dcb3d51201b70962b9cdb67bbbefa19bb3b5686ae5f8d9"
+  },
+  {
+    "batch": "robot",
+    "file": "Robot_generic_runtime.log",
+    "sha256_original": "a84a67fcc81d6965ff9c6d389045b9ed7a5036dd98d97f36b283960f568e82e0",
+    "sha256_packaged": "a84a67fcc81d6965ff9c6d389045b9ed7a5036dd98d97f36b283960f568e82e0"
+  },
+  {
+    "batch": "robot",
+    "file": "Robot_generic_stack.json",
+    "sha256_original": "e1aea74f2969f55e41aaa382d7266dbb438f7463f0b80c35b75e2196caf54f73",
+    "sha256_packaged": "e1aea74f2969f55e41aaa382d7266dbb438f7463f0b80c35b75e2196caf54f73"
+  }
+]

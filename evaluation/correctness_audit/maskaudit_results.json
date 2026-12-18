@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Robot",
+    "results": {
+      "primask": {
+        "counts": {
+          "exact": 59
+        },
+        "sites": 59,
+        "neutral_instances": 518
+      },
+      "basepri": {
+        "counts": {
+          "exact": 59
+        },
+        "sites": 59,
+        "neutral_instances": 518
+      }
+    },
+    "examples": []
+  },
+  {
+    "name": "MIDI-Synthesizer",
+    "results": {
+      "primask": {
+        "counts": {
+          "exact": 333
+        },
+        "sites": 178,
+        "neutral_instances": 291
+      },
+      "basepri": {
+        "counts": {
+          "exact": 333
+        },
+        "sites": 178,
+        "neutral_instances": 291
+      }
+    },
+    "examples": []
+  },
+  {
+    "name": "P2IM.Drone",
+    "results": {
+      "primask": {
+        "counts": {
+          "exact": 2585,
+          "contains": 1708
+        },
+        "sites": 158,
+        "neutral_instances": 822
+      },
+      "basepri": {
+        "counts": {
+          "exact": 44
+        },
+        "sites": 44,
+        "neutral_instances": 822
+      }
+    },
+    "examples": []
+  },
+  {
+    "name": "P2IM.Reflow_Oven",
+    "results": {
+      "primask": {
+        "counts": {
+          "exact": 44
+        },
+        "sites": 44,
+        "neutral_instances": 1196
+      },
+      "basepri": {
+        "counts": {
+          "exact": 44
+        },
+        "sites": 44,
+        "neutral_instances": 1196
+      }
+    },
+    "examples": []
+  },
+  {
+    "name": "P2IM.Soldering_Iron",
+    "results": {
+      "primask": {
+        "counts": {
+          "exact": 1127,
+          "unknown": 319
+        },
+        "sites": 324,
+        "neutral_instances": 1671
+      },
+      "basepri": {
+        "counts": {
+          "exact": 59
+        },
+        "sites": 59,
+        "neutral_instances": 1316
+      }
+    },
+    "examples": []
+  },
+  {
+    "name": "P2IM.Heat_Press",
+    "results": {
+      "primask": {
+        "counts": {
+          "exact": 109
+        },
+        "sites": 109,
+        "neutral_instances": 133
+      },
+      "basepri": {
+        "counts": {
+          "exact": 109
+        },
+        "sites": 109,
+        "neutral_instances": 133
+      }
+    },
+    "examples": []
+  },
+  {
+    "name": "nxp_lwip_http",
+    "results": {
+      "primask": {
+        "counts": {
+          "exact": 363
+        },
+        "sites": 75,
+        "neutral_instances": 592
+      },
+      "basepri": {
+        "counts": {
+          "exact": 69
+        },
+        "sites": 69,
+        "neutral_instances": 747
+      }
+    },
+    "examples": []
+  },
+  {
+    "name": "stm32_sine",
+    "results": {
+      "primask": {
+        "counts": {
+          "exact": 21
+        },
+        "sites": 21,
+        "neutral_instances": 1773
+      },
+      "basepri": {
+        "counts": {
+          "exact": 21
+        },
+        "sites": 21,
+        "neutral_instances": 1773
+      }
+    },
+    "examples": []
+  }
+]

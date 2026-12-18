@@ -1,0 +1,24 @@
+report_id,disposition,recorded_runner_status,device_profile,runtime_seconds,note
+Robot,usable,completed,STM32F103RB,65.20792,Usable application reachability
+GPS-Receiver,budget exceeded,analysis budget exceeded,STM32F103RB,3609.55826,60-minute evaluator budget
+MIDI-Synthesizer,usable,completed,STM32F429ZI,193.88301,Usable application reachability
+P2IM.CNC,excluded,failed / inspect console,STM32F429ZI,0.51433,Initial stack-pointer / reset verification failed.
+P2IM.Console,budget exceeded,analysis budget exceeded,MK64FN1M0,3603.39921,60-minute evaluator budget
+P2IM.Drone,usable,completed,STM32F103RB,3228.06793,Usable application reachability
+P2IM.Gateway,budget exceeded,analysis budget exceeded,STM32F103RB,3605.80495,60-minute evaluator budget
+P2IM.Heat_Press,usable,completed,SAM3X8E,159.10104,Usable application reachability
+P2IM.PLC,budget exceeded,analysis budget exceeded,STM32F429ZI,3603.10534,60-minute evaluator budget
+P2IM.Reflow_Oven,usable,completed,STM32F103RB,563.71088,Usable application reachability
+P2IM.Soldering_Iron,usable,completed,STM32F103RB,500.37772,Usable application reachability
+P2IM.Steering_Control,budget exceeded,analysis budget exceeded,SAM3X8E,3603.24398,60-minute evaluator budget
+Pretender.max32_rf_door_lock,excluded,completed,MAX32600,11.29112,Indirect startup jump and dynamic vector behavior; no usable application reachability.
+Pretender.max32_thermostat,excluded,completed,MAX32600,14.14973,Indirect startup jump and dynamic vector behavior; no usable application reachability.
+Stepper-Motor,budget exceeded,analysis budget exceeded,STM32F446RE,3607.0608,60-minute evaluator budget
+XML_Parser,budget exceeded,analysis budget exceeded,STM32L152RE,3614.61953,60-minute evaluator budget
+nxp_lwip_http,usable,completed,MK64FN1M0,516.79721,Usable application reachability
+st-plc,budget exceeded,analysis budget exceeded,STM32F401RE,3621.85175,60-minute evaluator budget
+stm32_sine,usable,completed,STM32F103RB_SINE,714.37699,Usable application reachability
+stm32_tcp_echo_server,budget exceeded,analysis budget exceeded,STM32F469,3616.88339,60-minute evaluator budget
+stm32_udp_echo_server,budget exceeded,analysis budget exceeded,STM32F469,3616.64183,60-minute evaluator budget
+uEmu.3Dprinter,excluded,completed,STM32F103RE,114.81722,Completed report did not establish usable reset-to-application reachability.
+uEmu.GPSTracker,budget exceeded,analysis budget exceeded,SAM3X8E,3605.27531,60-minute evaluator budget

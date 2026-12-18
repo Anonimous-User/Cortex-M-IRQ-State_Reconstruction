@@ -1,0 +1,94 @@
+[
+  {
+    "name": "MIDI-Synthesizer",
+    "visits": 21203,
+    "startup_stores": 5030,
+    "unique_sites": 22,
+    "compared_sites": 22,
+    "stop": "first call",
+    "counts": {
+      "mask_exact": 44,
+      "nvic_exact": 3094,
+      "nvic_unknown": 910
+    },
+    "examples": []
+  },
+  {
+    "name": "P2IM.Drone",
+    "visits": 7800,
+    "startup_stores": 1447,
+    "unique_sites": 19,
+    "compared_sites": 19,
+    "stop": "first call",
+    "counts": {
+      "mask_exact": 38,
+      "nvic_exact": 1634
+    },
+    "examples": []
+  },
+  {
+    "name": "P2IM.Reflow_Oven",
+    "visits": 2486,
+    "startup_stores": 425,
+    "unique_sites": 19,
+    "compared_sites": 19,
+    "stop": "first call",
+    "counts": {
+      "mask_exact": 38,
+      "nvic_exact": 1634
+    },
+    "examples": []
+  },
+  {
+    "name": "P2IM.Soldering_Iron",
+    "visits": 21808,
+    "startup_stores": 3410,
+    "unique_sites": 20,
+    "compared_sites": 20,
+    "stop": "first call",
+    "counts": {
+      "mask_exact": 40,
+      "nvic_exact": 1720
+    },
+    "examples": []
+  },
+  {
+    "name": "P2IM.Heat_Press",
+    "visits": 7951,
+    "startup_stores": 1139,
+    "unique_sites": 34,
+    "compared_sites": 34,
+    "stop": "first call",
+    "counts": {
+      "mask_exact": 68,
+      "nvic_exact": 3060
+    },
+    "examples": []
+  },
+  {
+    "name": "nxp_lwip_http",
+    "visits": 8,
+    "startup_stores": 0,
+    "unique_sites": 8,
+    "compared_sites": 8,
+    "stop": "first call",
+    "counts": {
+      "mask_exact": 16,
+      "nvic_exact": 1376
+    },
+    "examples": []
+  },
+  {
+    "name": "stm32_sine",
+    "visits": 6126,
+    "startup_stores": 1274,
+    "unique_sites": 29,
+    "compared_sites": 29,
+    "stop": "first call",
+    "counts": {
+      "mask_exact": 58,
+      "nvic_exact": 2494
+    },
+    "examples": []
+  }
+]
